@@ -1,0 +1,26 @@
+=== 0. Module discovery ===
+  total local .lean files: 38
+  transitive closure of JSP496.R03_Closure: 35
+
+=== 1. Artifact freshness & logs ===
+  missing=0 stale=0 nonempty_logs=6
+  NONEMPTY_LOGS: [('FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique', 43), ('JSP496.G01_Placements', 299), ('JSP496.I04_InnerPin', 598), ('OAI.Combinatorics.GraphThreshold.Basic', 43), ('OAI.Combinatorics.GraphThreshold.FiniteProbability', 43), ('OAI.Combinatorics.GraphThreshold.Model', 43)]
+
+=== 2. Forbidden-token scan (comment/string-stripped) ===
+  TOTAL_HITS=0
+
+=== 3. Upstream 611.lean SHA-256 ===
+  sha256=2145e07edc51ae0ef7466b0e5635620240f11d51bd47af7f10a2beb56f6fe566 match=True
+
+=== 4. Kernel constant-kind & Lean.collectAxioms audit ===
+  lean --run exit=0 wall=55.7s
+  LOADED_LOCAL_MODULES=35/35 LOCAL_CONSTANTS=1662 SUSPICIOUS=0
+  ROOT_OK JSP496.R01_neg : [Classical.choice, Quot.sound, propext]
+  ROOT_OK JSP496.R01_strong : [Classical.choice, Quot.sound, propext]
+  ROOT_OK JSP496.R02_theta : [Classical.choice, Quot.sound, propext]
+  ROOT_OK JSP496.erdos_611_all_targets : [Classical.choice, Quot.sound, propext]
+  ROOT_OK JSP496.partII_matches_upstream : [Classical.choice, Quot.sound, propext]
+  ROOT_OK JSP496.partI_matches_upstream : [Classical.choice, Quot.sound, propext]
+  TOTAL_AUDITED_PUB_THMS=419 BAD=0 MISSING_ROOTS=0
+
+AUDIT PASS in 56.1s

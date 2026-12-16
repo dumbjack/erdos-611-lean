@@ -1,0 +1,17 @@
+build/
+.lake/
+*.olean
+*.ilean
+*.olean.server
+*.olean.private
+*.ir
+*.ir.sig
+*.c
+*.o
+*.log
+*.time
+*.tmp.*
+__pycache__/
+*.py[cod]
+.DS_Store
+!evidence/*.log

@@ -1,0 +1,6 @@
+'JSP496.R01_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP496.R01_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP496.R02_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP496.erdos_611_all_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP496.partI_matches_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP496.partII_matches_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
