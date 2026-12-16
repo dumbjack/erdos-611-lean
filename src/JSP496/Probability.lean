@@ -1,13 +1,17 @@
-import JSP496.Basic
-import OAI.Combinatorics.GraphThreshold.FiniteProbability
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Linarith
+module
+
+public import JSP496.Basic
+public import OAI.Combinatorics.GraphThreshold.FiniteProbability
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /- P01–P03: finite probability, sampling without replacement, binomial/Chernoff bounds,
    and `hitWeight` bridge, reusing `OAI.LeanBlast.SecondKahnKalai.FiniteLaw`

@@ -1,6 +1,10 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace JSP496
 

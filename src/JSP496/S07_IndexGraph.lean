@@ -1,8 +1,12 @@
-import JSP496.S06_PhaseSeed
-import JSP496.Twins
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import JSP496.S06_PhaseSeed
+public import JSP496.Twins
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+@[expose] public section
 
 /-!
 # S07: Fixed-Size Index Graph `H`

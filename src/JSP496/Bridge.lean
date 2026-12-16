@@ -1,7 +1,11 @@
-import JSP496.Basic
-import JSP496.Targets
-import Mathlib.Analysis.Asymptotics.Lemmas
-import Mathlib.Tactic.Linarith
+module
+
+public import JSP496.Basic
+public import JSP496.Targets
+public import Mathlib.Analysis.Asymptotics.Lemmas
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 namespace JSP496
 

@@ -1,4 +1,8 @@
-import JSP496.G01_Placements
+module
+
+public import JSP496.G01_Placements
+
+@[expose] public section
 
 /- G02: Grid modular addressing, exact block counts, and first separation
    (`LINEAR-TRANSVERSALS.md` §A grid for reusing the same vertices). -/

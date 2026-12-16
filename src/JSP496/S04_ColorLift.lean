@@ -1,7 +1,11 @@
-import JSP496.S03_OldForest
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Finset.Card
+module
+
+public import JSP496.S03_OldForest
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Finset.Card
+
+@[expose] public section
 
 /- S04: The `b`-color lift of the unlifted forest graph `F₀` from `PHASE-SEED.md`:
    - `2m` leaf-copy domination bound for any independent set of guard copies,

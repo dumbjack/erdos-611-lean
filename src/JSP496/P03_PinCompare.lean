@@ -1,7 +1,11 @@
-import JSP496.G04_LeafCoverage
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Sum
+module
+
+public import JSP496.G04_LeafCoverage
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Sum
+
+@[expose] public section
 
 /- P03: Exact permutation-pullback vs. Bernoulli comparison for monotone events
    (`P_fixed(E) ≤ 2 * P_Bernoulli(E)`), binomial upper tail, disjoint-support Bernoulli
@@ -248,11 +252,11 @@ theorem blockPermPullback_eq_blockEmbed (g : GridParams) {lc : ℕ} {gc : Fin g.
   rw [blockPermPullback, Finset.mem_filter, Finset.mem_filter]
   rcases w with ⟨c, i⟩ | ⟨c, i⟩ <;> simp only [GridParams.blockEmbed, Finset.mem_filter, Finset.mem_univ, true_and]
 
-private def classSizes (b lc : ℕ) (gc : Fin b → ℕ) : Fin b ⊕ Fin b → ℕ
+def classSizes (b lc : ℕ) (gc : Fin b → ℕ) : Fin b ⊕ Fin b → ℕ
   | Sum.inl _ => lc
   | Sum.inr c => gc c
 
-private def localSigmaEquiv (b lc : ℕ) (gc : Fin b → ℕ) :
+def localSigmaEquiv (b lc : ℕ) (gc : Fin b → ℕ) :
     LocalVertex b lc gc ≃ Σ s : Fin b ⊕ Fin b, Fin (classSizes b lc gc s) where
   toFun
     | Sum.inl (c, i) => ⟨Sum.inl c, i⟩
@@ -263,7 +267,7 @@ private def localSigmaEquiv (b lc : ℕ) (gc : Fin b → ℕ) :
   left_inv := by rintro (⟨c, i⟩ | ⟨c, i⟩) <;> rfl
   right_inv := by rintro ⟨_ | _, _⟩ <;> rfl
 
-private def blockPermSigmaEquiv (b lc : ℕ) (gc : Fin b → ℕ) :
+def blockPermSigmaEquiv (b lc : ℕ) (gc : Fin b → ℕ) :
     BlockPerm b lc gc ≃ ∀ s : Fin b ⊕ Fin b, Equiv.Perm (Fin (classSizes b lc gc s)) where
   toFun π
     | Sum.inl c => π.leaf c

@@ -1,6 +1,10 @@
-import JSP496.O04_LinearAllC
-import JSP496.Bridge
-import JSP496.T06_Threshold
+module
+
+public import JSP496.O04_LinearAllC
+public import JSP496.Bridge
+public import JSP496.T06_Threshold
+
+@[expose] public section
 
 /-!
 # R03: Unconditional Closure of JSP-000496 (Erdős Problem #611)

@@ -1,4 +1,8 @@
-import JSP496.Basic
+module
+
+public import JSP496.Basic
+
+@[expose] public section
 
 namespace JSP496
 

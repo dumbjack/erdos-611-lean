@@ -1,7 +1,11 @@
-import JSP496.S02_Hall
-import JSP496.S03_OldForest
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Finset.Max
+module
+
+public import JSP496.S02_Hall
+public import JSP496.S03_OldForest
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Finset.Max
+
+@[expose] public section
 
 /- S05: Deterministic repair lemma on the unlifted forest graph `F₀` from `PHASE-SEED.md`.
    Given a damaged vertex set `D`, if every root is available and every non-root level `j`

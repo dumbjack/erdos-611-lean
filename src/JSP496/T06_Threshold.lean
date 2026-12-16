@@ -1,6 +1,10 @@
-import JSP496.Bridge
-import JSP496.T03_LocalAvoid
-import JSP496.T04_Incidence
+module
+
+public import JSP496.Bridge
+public import JSP496.T03_LocalAvoid
+public import JSP496.T04_Incidence
+
+@[expose] public section
 
 /- T05 (assembly), T06 (simultaneous success), T07 (integer orders), and R02 (Part II
    conditional on O04). Matches `THRESHOLD.md` §§"Assembly and simultaneous success"

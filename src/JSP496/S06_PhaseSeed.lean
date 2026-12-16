@@ -1,13 +1,17 @@
-import JSP496.S01_ForestParams
-import JSP496.S02_Hall
-import JSP496.S03_OldForest
-import JSP496.S04_ColorLift
-import JSP496.S05_Repair
-import JSP496.Probability
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Algebra.Order.Ring.Pow
+module
+
+public import JSP496.S01_ForestParams
+public import JSP496.S02_Hall
+public import JSP496.S03_OldForest
+public import JSP496.S04_ColorLift
+public import JSP496.S05_Repair
+public import JSP496.Probability
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Algebra.Order.Ring.Pow
+
+@[expose] public section
 
 /- S06: Probabilistic phase-seed tail bound and `S06_phase_seed` (`PHASE-SEED.md`).
    Also exports the unlifted `S06_old_tail` for `S07_index_graph`. -/

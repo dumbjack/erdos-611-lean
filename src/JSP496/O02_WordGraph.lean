@@ -1,4 +1,8 @@
-import JSP496.G02_Grid
+module
+
+public import JSP496.G02_Grid
+
+@[expose] public section
 
 /- O02: Outer word-name graph construction, `(b + 1)`-partiteness, vertex count,
    and MIS lower bound (`LINEAR-TRANSVERSALS.md` §§Words for the final selection,

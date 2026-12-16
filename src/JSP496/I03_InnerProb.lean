@@ -1,5 +1,9 @@
-import JSP496.I02_InnerCover
-import JSP496.P03_PinCompare
+module
+
+public import JSP496.I02_InnerCover
+public import JSP496.P03_PinCompare
+
+@[expose] public section
 
 /- I03: Four bad-event probability bounds (heavy blocks, lost private cliques,
    lost selector placements, and conditional non-heavy hit blocks) and averaging

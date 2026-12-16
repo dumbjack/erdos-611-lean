@@ -1,4 +1,8 @@
-import JSP496.O02_WordGraph
+module
+
+public import JSP496.O02_WordGraph
+
+@[expose] public section
 
 /- O03: Cyclic-shift word tuples and anti-transversal (pin avoidance) lemma
    (`LINEAR-TRANSVERSALS.md` §Avoiding every small set of pins). -/

@@ -1,6 +1,10 @@
-import JSP496.Twins
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Data.Fintype.Pigeonhole
+module
+
+public import JSP496.Twins
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Data.Fintype.Pigeonhole
+
+@[expose] public section
 
 /- T02: Balanced multipartite twin padding and `2u`-clique blowup.
    Matches `THRESHOLD.md` §§"Padding" and "The local graph on an edge",

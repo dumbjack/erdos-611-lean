@@ -4,9 +4,13 @@
    (SHA256 2145e07edc51ae0ef7466b0e5635620240f11d51bd47af7f10a2beb56f6fe566).
    Copyright 2026 The Formal Conjectures Authors; Apache-2.0.
    No theorem from the upstream question file is imported. -/
-import Mathlib.Analysis.Asymptotics.Defs
-import Mathlib.Basic.Real.Basic
-import FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique
+module
+
+public import Mathlib.Analysis.Asymptotics.Defs
+public import Mathlib.Basic.Real.Basic
+public import FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique
+
+@[expose] public section
 
 open Filter
 open scoped Asymptotics

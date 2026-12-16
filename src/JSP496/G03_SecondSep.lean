@@ -1,4 +1,8 @@
-import JSP496.G02_Grid
+module
+
+public import JSP496.G02_Grid
+
+@[expose] public section
 
 /- G03: Second separation — cross-placement distinct-color guard conflict edges at shared
    leaf positions, preserving the induced subgraph on every placement. -/

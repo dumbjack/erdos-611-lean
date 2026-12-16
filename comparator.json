@@ -1,0 +1,15 @@
+{
+  "challenge_module": "JSP496.Challenge",
+  "solution_module": "JSP496.R03_Closure",
+  "theorem_names": [
+    "JSP496.R01_neg",
+    "JSP496.R01_strong",
+    "JSP496.R02_theta",
+    "JSP496.erdos_611_all_targets"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

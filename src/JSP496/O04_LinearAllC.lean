@@ -1,9 +1,13 @@
-import JSP496.I04_InnerPin
-import JSP496.O01_OuterParams
-import JSP496.O02_WordGraph
-import JSP496.O03_AntiTransversal
-import JSP496.G04_LeafCoverage
-import JSP496.Twins
+module
+
+public import JSP496.I04_InnerPin
+public import JSP496.O01_OuterParams
+public import JSP496.O02_WordGraph
+public import JSP496.O03_AntiTransversal
+public import JSP496.G04_LeafCoverage
+public import JSP496.Twins
+
+@[expose] public section
 
 /- O04: Linear clique-transversal construction at every prescribed MIS density `c ∈ (0, 1)`
    (`LINEAR-TRANSVERSALS.md` §Assembly). Combines `O01_outer_grid_of_I04`, `I04_inner_pin`,

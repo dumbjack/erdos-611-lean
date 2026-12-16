@@ -1,4 +1,8 @@
-import JSP496.Probability
+module
+
+public import JSP496.Probability
+
+@[expose] public section
 
 /- G01: sparse placement family of `t = ⌈exp(z^2)⌉₊` subsets of `Fin d` of size `f`,
    with pairwise intersections strictly `< f / (4 * L)`. -/

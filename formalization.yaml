@@ -1,0 +1,52 @@
+version: v0.4
+
+project:
+  name: "Erdős Problem #611: Clique Transversals for Graphs with Large Maximal Cliques"
+  description: >-
+    Unconditional Lean 4 formalization of Erdős Problem #611 (Erdős–Gallai–Tuza 1992),
+    disproving Part I by constructing for every 0 < c < 1 a family of graphs on n
+    vertices with all maximal cliques of size at least c * n and clique transversal
+    number at least δ * n for a constant δ > 0 (all sufficiently large n), and
+    establishing Part II by showing that the clique threshold satisfies
+    cliqueThreshold c n = Θ(n) as n → ∞.
+  authors:
+    - "dumbjack"
+  responsible_maintainers:
+    - "dumbjack"
+  license: Apache-2.0
+
+classification:
+  arxiv:
+    - math.CO
+  msc2020:
+    - "05C69"
+    - "05C35"
+
+sources:
+  - title: "Erdős–Gallai–Tuza (1992), Discrete Mathematics 108, 279–289; Erdős Problems #611"
+    type: paper
+    url: "https://www.erdosproblems.com/611"
+    relationship: background
+  - title: "Cinna Davis, erdos-611-clique-transversals (LINEAR-TRANSVERSALS.md, THRESHOLD.md)"
+    type: web discussion
+    url: "https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/erdos-611-clique-transversals"
+    relationship: formalizes
+    contributors:
+      - name: "Cinna Davis"
+        role: "Informal mathematical solution (OpenAI Codex-assisted, citing 21ybv and Fischer et al.)"
+  - title: "google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/611.lean"
+    type: other
+    url: "https://github.com/google-deepmind/formal-conjectures/blob/2c4d229408b25c2df6e2ac43e42d3b95bfbf8d8a/FormalConjectures/ErdosProblems/611.lean"
+    relationship: adapts
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: "AI-assisted Lean 4 formalization and cross-audit (multi-agent workflow with local Lean 4 compilation and leanchecker verification)"
+
+review:
+  status: author-verified
+  notes: >-
+    Verified locally on Lean 4.34.1 across all 35 closure modules (419 audited public theorems,
+    0 forbidden tokens, per-module leanchecker 35/35 OK, standard axioms only).
+    Note: Palomar submission requires upgrading toolchain to >= v4.35.0-rc2 and porting to Lean module system.

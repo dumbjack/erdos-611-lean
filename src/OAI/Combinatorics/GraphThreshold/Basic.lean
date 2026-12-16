@@ -1,4 +1,8 @@
-import OAI.Combinatorics.GraphThreshold.Model
+module
+
+public import OAI.Combinatorics.GraphThreshold.Model
+
+@[expose] public section
 
 namespace OAI
 

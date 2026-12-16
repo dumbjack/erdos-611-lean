@@ -1,6 +1,10 @@
-import JSP496.Probability
-import Mathlib.Combinatorics.Hall.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import JSP496.Probability
+public import Mathlib.Combinatorics.Hall.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /- S02: Robust Hall slot lists via probabilistic method (without-replacement counting).
    Matches `Blueprint/LeafContracts.v0.lean` (`RobustHall` and `S02_hall_exists`). -/

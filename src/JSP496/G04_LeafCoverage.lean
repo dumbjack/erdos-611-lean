@@ -1,6 +1,10 @@
-import JSP496.G03_SecondSep
-import JSP496.Probability
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import JSP496.G03_SecondSep
+public import JSP496.Probability
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /- G04: Leaf coverage bound for arbitrary independent sets of grid guards across all
    placements (reusing `G04_color_lock` and `G03`), plus the canonical equivalence bridge

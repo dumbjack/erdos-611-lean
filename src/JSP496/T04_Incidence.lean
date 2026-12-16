@@ -1,6 +1,10 @@
-import JSP496.Hypergraph
-import JSP496.Probability
-import Mathlib.Tactic.Ring
+module
+
+public import JSP496.Hypergraph
+public import JSP496.Probability
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /- T04: Fixed finite dense linear Berge-triangle-free `k`-uniform hypergraph.
    Matches `THRESHOLD.md` §"A fixed finite incidence structure" and

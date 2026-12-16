@@ -1,10 +1,14 @@
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Basic.Real.Basic
-import Mathlib.Order.Filter.AtTopBot.Basic
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Order.Filter.AtTopBot.Basic
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /- Independent, placeholder-free core definitions and lemmas for JSP-000496 (Erdős 611). -/
 namespace JSP496

@@ -1,5 +1,9 @@
-import JSP496.P03_PinCompare
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import JSP496.P03_PinCompare
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 /- O01: Outer grid parameters, asymptotics, and uniform permutation existence
    (`LINEAR-TRANSVERSALS.md` §From random pins to arbitrary pins). -/

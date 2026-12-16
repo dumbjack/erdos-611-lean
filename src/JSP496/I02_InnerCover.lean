@@ -1,4 +1,8 @@
-import JSP496.I01_InnerGraph
+module
+
+public import JSP496.I01_InnerGraph
+
+@[expose] public section
 
 /- I02: Leaf coverage bound (`≤ 16 * m * M`) for any independent set of nonleaves in
    `innerGraph`, plus the deterministic pin-avoiding MIS assembly lemma used by I04

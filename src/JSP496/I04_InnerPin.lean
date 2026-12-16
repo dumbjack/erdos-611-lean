@@ -1,7 +1,11 @@
-import JSP496.I03_InnerProb
-import JSP496.S06_PhaseSeed
-import JSP496.S07_IndexGraph
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import JSP496.I03_InnerProb
+public import JSP496.S06_PhaseSeed
+public import JSP496.S07_IndexGraph
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 /- I04: Asymptotic parameter assembly for the inner two-scale pin graph, combining
    S06 (`phase_seed`), S07 (`index_graph`), G02 (`exists_of_G01`), I01, I02, and I03

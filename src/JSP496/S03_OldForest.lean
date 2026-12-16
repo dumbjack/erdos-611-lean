@@ -1,8 +1,12 @@
-import JSP496.Basic
-import JSP496.S01_ForestParams
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.Fin
+module
+
+public import JSP496.Basic
+public import JSP496.S01_ForestParams
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.Fin
+
+@[expose] public section
 
 /- S03: The unlifted forest-and-guard graph `F₀` from `PHASE-SEED.md`,
    its tree ancestry API, leaf-neighborhood clique property, guard-count identity,

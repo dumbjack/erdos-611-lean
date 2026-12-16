@@ -1,6 +1,10 @@
-import JSP496.T02_Blowup
-import JSP496.Probability
-import Mathlib.Tactic.Ring
+module
+
+public import JSP496.T02_Blowup
+public import JSP496.Probability
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /- T03: Local dense-set avoiding lemma under independent uniform fibre bijections.
    Matches `THRESHOLD.md` §"The local graph on an edge" and

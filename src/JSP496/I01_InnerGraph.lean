@@ -1,5 +1,9 @@
-import JSP496.G04_LeafCoverage
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import JSP496.G04_LeafCoverage
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /- I01: Inner two-scale graph construction — grid `fullGraph` augmented with `b`-colored
    copies of private `H`-clique names and placement selector names, plus `LeafGuard`
