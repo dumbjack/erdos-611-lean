@@ -1,0 +1,43 @@
+name: Verify Erdős #611 (Lean 4)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_lc:
+        description: "leanchecker mode: 0 (skip), 1 (all 35 modules), 2 (all 35 + --fresh on R03_Closure)"
+        required: false
+        default: "1"
+        type: choice
+        options:
+          - "0"
+          - "1"
+          - "2"
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify SHA256SUMS
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Install elan and Lean 4.34.1
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+
+      - name: Build JSP496.R03_Closure, run audit, and run leanchecker
+        env:
+          RUN_AUDIT: "1"
+          RUN_LC: ${{ github.event.inputs.run_lc || '1' }}
+        run: ./reproduce.sh
