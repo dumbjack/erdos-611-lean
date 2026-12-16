@@ -1,7 +1,7 @@
 # `erdos-611-lean` — Lean 4 Formalization of Erdős Problem #611 (JSP-000496)
 
-> **Status: `LOCAL_COMPLETE` (private, pending independent audit).**
-> All three JSP-000496 root targets are unconditionally closed by `JSP496.erdos_611_all_targets` in `src/JSP496/R03_Closure.lean`, built on Lean `4.34.1` and `mathlib4`. This repository is prepared for private upload pending independent external audit (see Verification & Caveats below).
+> **Status: `UNCONDITIONAL_CLOSURE` (public release; independent third-party audit welcome).**
+> All three JSP-000496 root targets are unconditionally closed by `JSP496.erdos_611_all_targets` in `src/JSP496/R03_Closure.lean`, built on Lean `4.34.1` and `mathlib4` (see Verification & Caveats below for exact verification scope).
 
 ## Main Theorems (`src/JSP496/R03_Closure.lean`)
 
@@ -79,7 +79,7 @@ python3 scripts/audit.py \
 
 ## Verification & Caveats
 
-- **Packaged clean fast-path build & audit (2026-12-16 CST, Apple Silicon Mac, prebuilt `mathlib4`):** `MATHLIB_PKGS=... RUN_AUDIT=1 RUN_LC=0 ./reproduce.sh /tmp/test_611_build` compiled all **35/35** closure modules from scratch with exit code `0` (`155.2s` serial sum; max single module `22.4s` on `JSP496.I04_InnerPin`, `21.7s` on `JSP496.O01_OuterParams`; `missing=0`, `stale=0`), then passed `scripts/audit.py` (`AUDIT PASS in 74.0s`):
+- **Packaged clean fast-path build & audit (2026-12-16 CST, Apple Silicon Mac, prebuilt `mathlib4`):** `MATHLIB_PKGS=... RUN_AUDIT=1 RUN_LC=0 ./reproduce.sh /tmp/erdos611_repro` compiled all **35/35** closure modules from scratch with exit code `0` (`194.7s` serial sum; max single module `31.7s` on `JSP496.O01_OuterParams`, `26.3s` on `JSP496.I04_InnerPin`; `missing=0`, `stale=0`), then passed `scripts/audit.py` (`AUDIT PASS in 54.6s`):
   - **Logs:** `nonempty_logs=2` (`JSP496.G01_Placements`, `299 B`; `JSP496.I04_InnerPin`, `598 B`), both containing solely harmless `Try this: ring_nf` hints. (The earlier workspace log `evidence/audit_r03.log` also recorded 4 benign `nice: setpriority: Operation not permitted` lines of `43 B` each from an initial wrapper script.)
   - **Integrity & forbidden-token scans:** `SHA256SUMS.txt` `43/43` verified (`bad=0`); upstream `611.lean` SHA-256 matched (`2145e07edc51ae0ef7466b0e5635620240f11d51bd47af7f10a2beb56f6fe566`); `0` hits for `sorry|sorryAx|admit|axiom|native_decide|implemented_by|extern|unsafe|partial|trustCompiler` both after stripping comments/strings and in raw `grep` across all 35 files under `src/`.
   - **Kernel & axiom audit:** `LOADED_LOCAL_MODULES=35/35`, `LOCAL_CONSTANTS=1662`, `SUSPICIOUS=0`, `TOTAL_AUDITED_PUB_THMS=419`, `BAD=0`, `MISSING_ROOTS=0`. All 6 exported root theorems (`R01_neg`, `R01_strong`, `R02_theta`, `erdos_611_all_targets`, `partI_matches_upstream`, `partII_matches_upstream`) depend strictly on `[propext, Classical.choice, Quot.sound]`.
@@ -87,11 +87,11 @@ python3 scripts/audit.py \
 - **Caveats / not yet run:**
   - `leanchecker --fresh` (which additionally replays `mathlib4` and Lean core `.olean`s) has **not** been executed.
   - A full blank-machine run of the `lake exe cache get && lake build JSP496.R03_Closure` branch (without `MATHLIB_PKGS`) has **not** been executed; only the `MATHLIB_PKGS` fast path and `lakefile.toml`/`lake-manifest.json` pinning were checked locally.
-  - Independent third-party review of statement equivalence (including `SimpleGraph.cliqueSizes` and `SimpleGraph.cliqueTransversalNumber` in `Clique.lean`) against the official Erdős #611 / JSP-000496 specification is still recommended prior to public submission.
+  - Independent third-party review of statement equivalence (including `SimpleGraph.cliqueSizes` and `SimpleGraph.cliqueTransversalNumber` in `Clique.lean`) against the official Erdős #611 / JSP-000496 specification has not yet been performed.
 
 ## Acknowledgments & Upstream Licenses
 
-- **Originating problem & mathematical proof sources:** Erdős, Gallai, and Tuza (1992, *Discrete Math.* 279–289); Erdős (1994, 1999); cited work of `21ybv` / Fischer et al.; and the Cinna Davis research project (OpenAI Codex-assisted), [solved-conjectures / erdos-611-clique-transversals](https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/erdos-611-clique-transversals).
+- **Originating problem & mathematical proof sources:** Erdős, Gallai, and Tuza (1992, *Discrete Math.* 279–289); Erdős (1994, 1999) ([erdosproblems.com/611](https://www.erdosproblems.com/611)); cited work of `21ybv` and Fischer et al.; and Cinna Davis’s informal proofs from [itsdavis.com](https://itsdavis.com/) ([solved-conjectures / erdos-611-clique-transversals](https://github.com/1337isnot1337/solved-conjectures/tree/dadaaae8c4a91f953740c790566281c5850c27d4/results/erdos-611-clique-transversals): [counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md), [threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/THRESHOLD.md)).
 - **`google-deepmind/formal-conjectures`:** Copyright The Formal Conjectures Authors, Apache-2.0 (see `upstream_ref/FC_LICENSE`).
 - **`openai/math`:** Apache-2.0 (see `upstream_ref/OAI_LICENSE`).
 - **`leanprover-community/mathlib4`:** Apache-2.0.
