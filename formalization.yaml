@@ -10,9 +10,9 @@ project:
     establishing Part II by showing that the clique threshold satisfies
     cliqueThreshold c n = Θ(n) as n → ∞.
   authors:
-    - "dumbjack"
+    - "Hong Haomiao"
   responsible_maintainers:
-    - "dumbjack"
+    - "Hong Haomiao"
   license: Apache-2.0
 
 classification:
