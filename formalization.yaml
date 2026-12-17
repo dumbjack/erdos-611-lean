@@ -34,10 +34,20 @@ sources:
     contributors:
       - name: "Cinna Davis"
         role: "Informal mathematical solution (OpenAI Codex-assisted, citing 21ybv and Fischer et al.)"
-  - title: "google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/611.lean"
-    type: other
-    url: "https://github.com/google-deepmind/formal-conjectures/blob/2c4d229408b25c2df6e2ac43e42d3b95bfbf8d8a/FormalConjectures/ErdosProblems/611.lean"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/2c4d229408b25c2df6e2ac43e42d3b95bfbf8d8a/FormalConjectures/ErdosProblems/611.lean"
     relationship: adapts
+    note: >-
+      Adapts the upstream Lean statement of Erdős Problem #611, specifically
+      erdos_611.parts.i and erdos_611.parts.ii, together with the definitions
+      AllMaximalCliquesAtLeast and cliqueThreshold. Also reuses the associated
+      FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique definitions
+      SimpleGraph.cliqueSizes, SimpleGraph.IsBigMaximalClique,
+      SimpleGraph.IsCliqueTransversal and SimpleGraph.cliqueTransversalNumber
+      from the same pinned repository snapshot. The original problem statements
+      and definitions are reused; the proofs of the submitted targets are not
+      taken from the upstream question file.
 
 automation:
   methods:
@@ -47,6 +57,14 @@ automation:
 review:
   status: author-verified
   notes: >-
-    Verified locally on Lean 4.34.1 across all 35 closure modules (419 audited public theorems,
-    0 forbidden tokens, per-module leanchecker 35/35 OK, standard axioms only).
-    Note: Palomar submission requires upgrading toolchain to >= v4.35.0-rc2 and porting to Lean module system.
+    The historical local audit covered the pre-port source snapshot recorded in
+    commit 67f68ccdc2b2159f9264d92d336973ddb064b09c (Lean 4.34.1,
+    Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612): 35 closure modules,
+    419 audited public theorems, 0 forbidden tokens, per-module leanchecker
+    35/35 OK, standard axioms only. These measurements refer to that snapshot,
+    not to the ported sources. The module-system port was completed in commit
+    4b4acc11cbdd22a9d9e836a8faaa6de08376dd59; the Palomar submission uses Lean 4.36.0
+    and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Palomar Preflight
+    passed on commit b5fb65542dc63b6bfa700b97077ec71349e6de55 (workflow run 49833517244).
+    The archived 4.34.1 local audit has not been represented as a fresh audit of
+    the ported snapshot.
