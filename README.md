@@ -1,5 +1,10 @@
 # `erdos-611-lean` — Lean 4 Formalization of Erdős Problem #611 (JSP-000496)
 
+**Contribution and AI disclosure**
+
+洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
+
+
 > **Status: `UNCONDITIONAL_CLOSURE` (public release; independent third-party audit welcome).**
 > All three JSP-000496 root targets are unconditionally closed by `JSP496.erdos_611_all_targets` in `src/JSP496/R03_Closure.lean`. The Palomar submission uses Lean `4.36.0` and the pinned Mathlib version below; see Verification & Caveats for the separate historical audit.
 
