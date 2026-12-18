@@ -10,9 +10,9 @@ project:
     establishing Part II by showing that the clique threshold satisfies
     cliqueThreshold c n = Θ(n) as n → ∞.
   authors:
-    - "Hong Haomiao"
+    - "洪浩淼 (Hong Haomiao)"
   responsible_maintainers:
-    - "Hong Haomiao"
+    - "洪浩淼 (Hong Haomiao)"
   license: Apache-2.0
 
 classification:
@@ -52,10 +52,11 @@ related_formalizations:
 automation:
   methods:
     - method: agent
-      tool_setup: "AI-assisted Lean 4 formalization and cross-audit (multi-agent workflow with local Lean 4 compilation and leanchecker verification)"
+      tool_setup: "AI-generated Lean 4 formalization and cross-audit (multi-agent workflow with local Lean 4 compilation and leanchecker verification)"
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed."
 
 review:
-  status: author-verified
+  status: "Machine-checked; no independent human mathematical review claimed"
   notes: >-
     The historical local audit covered the pre-port source snapshot recorded in
     commit 67f68ccdc2b2159f9264d92d336973ddb064b09c (Lean 4.34.1,
